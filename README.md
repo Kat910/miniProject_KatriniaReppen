@@ -1,4 +1,4 @@
-# mini_project_reppenKatrinia
+# miniProject_KatriniaReppen
 
 # Louisville Metro Animal Shelter Data Analysis
 
@@ -31,7 +31,4 @@ Katrinia Reppen
 
 ## License
 n/a
-# miniProject_KatriniaReppen
-# miniProject_KatriniaReppen
-# miniProject_KatriniaReppen
-# miniProject_KatriniaReppen
+
