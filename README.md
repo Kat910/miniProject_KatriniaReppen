@@ -24,8 +24,7 @@ Each chart can also be found in the plots directory.
 
 ## Data Sources
 - Yearly shelter data (2021 - 2025) CSV file (provided in `data/`)
-- Can be found on:
-![Alt](https://data.louisvilleky.gov)
+- Can be found on the Louisville Metro site https://data.louisvilleky.gov
 
 ## Author
 Katrinia Reppen
